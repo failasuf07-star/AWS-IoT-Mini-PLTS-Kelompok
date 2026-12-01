@@ -1,0 +1,18 @@
+
+# Virtual environment
+venv/
+.venv/
+
+# Konfigurasi rahasia
+config.py
+.env
+secrets.toml
+.streamlit/secrets.toml
+
+# Backup firmware ESP32
+*.bin
+backup/
+
+# Python cache
+__pycache__/
+*.pyc
